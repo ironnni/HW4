@@ -1,0 +1,70 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.site-header {
+  position: relative;
+  height: 52px;
+  background: white;
+  border-bottom: 1px solid #000;
+  z-index: 20;
+}
+
+.logo-tab,
+.cart-tab {
+  position: absolute;
+  top: 0;
+  width: 70px;
+  height: 52px;
+  border: 1px solid #000;
+  border-top: none;
+  color: #000;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  z-index: 30;
+}
+
+.logo-tab {
+  left: 0;
+}
+
+.cart-tab {
+  right: 0;
+}
+
+.tabs-menu {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 35px;
+  z-index: 25;
+}
+
+.tab {
+  position: relative;
+  top: 18px;
+  padding: 6px 18px;
+  border: 1px solid #000;
+  border-bottom: none;
+  border-radius: 20px 20px 0 0;
+  background: white;
+  color: #000;
+  text-decoration: none;
+  font-size: 22px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.tab.active {
+  top: 0;
+}
